@@ -1,4 +1,4 @@
-module files
+module TestingHttp
 
 go 1.24.1
 
